@@ -1,0 +1,30 @@
+aid: bannx
+name: Bannx
+description: 'Bannx is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/bannx/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-06'
+modified: '2026-12-06'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://bannx.com
+- type: Documentation
+  url: https://bannx.com/docs
+x-submission-notes: 'Bannx Render API: render on-brand images, PDFs and videos from templates, single
+  and bulk. OpenAPI https://bannx.com/openapi.json (95KB), llms.txt, remote MCP https://bannx.com/mcp,
+  /.well-known/mcp.json.'
+x-submission-probe: root 200; invented path 404 json; /docs 200; /openapi.json 200 application/json 95KB;
+  llms.txt 200
