@@ -64,5 +64,139 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Bannx is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://bannx.com
+Bannx provides a Render API that transforms design templates into on‑brand images, PDFs and videos. The service supports single‑item rendering as well as bulk jobs, offers workflow execution, brand data retrieval, and stable error codes. Documentation and guides are available at https://bannx.com/docs, and the OpenAPI specification can be fetched from https://bannx.com/openapi.json.
+
+**Areas:** Company · Render · API · Images · PDFs · Videos
+
+## Bannx on APIs.io
+
+Everything profiled for Bannx is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/bannx/](https://apis.io/providers/bannx/)** — or go straight to one of the APIs or properties below.
+
+### APIs (7)
+
+- [Bannx Brands API](https://apis.io/apis/bannx/bannx-brands-api/) — The Brands API from Bannx — 2 operation(s) for brands.
+- [Bannx Content API](https://apis.io/apis/bannx/bannx-content-api/) — The Content API from Bannx — 2 operation(s) for content.
+- [Bannx Creatives API](https://apis.io/apis/bannx/bannx-creatives-api/) — The Creatives API from Bannx — 4 operation(s) for creatives.
+- [Bannx Integrations API](https://apis.io/apis/bannx/bannx-integrations-api/) — The Integrations API from Bannx — 7 operation(s) for integrations.
+- [Bannx Templates API](https://apis.io/apis/bannx/bannx-templates-api/) — The Templates API from Bannx — 2 operation(s) for templates.
+- [Bannx Verified documents API](https://apis.io/apis/bannx/bannx-verified-documents-api/) — The Verified documents API from Bannx — 2 operation(s) for verified documents.
+- [Bannx Workflows API](https://apis.io/apis/bannx/bannx-workflows-api/) — The Workflows API from Bannx — 2 operation(s) for workflows.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Bannx Webhooks](https://apis.io/asyncapis/bannx/bannx-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Bannx Agentic Access](https://apis.io/agentic-access/bannx/bannx-agentic-access/)
+
+#### JSON Schema (4)
+
+The data models the API reads and writes.
+
+- [Brand](https://apis.io/schemas/bannx/bannx-brand/)
+- [PublicTemplate](https://apis.io/schemas/bannx/bannx-public-template/)
+- [RenderResult](https://apis.io/schemas/bannx/bannx-render-result/)
+- [SignedRenderOptions](https://apis.io/schemas/bannx/bannx-signed-render-options/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Bannx Context](https://apis.io/jsonld/bannx/bannx-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Bannx API Rules](https://apis.io/rules/bannx/bannx-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Bannx Authentication](https://apis.io/security/bannx/bannx-authentication/)
+- [Bannx Domain Security](https://apis.io/security/bannx/bannx-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Bannx Plans Pricing](https://apis.io/plans/bannx/bannx-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://bannx.com)
+- [Documentation](https://bannx.com/docs)
+- [API reference](https://bannx.com/openapi.json)
+- [Pricing](https://bannx.com/pricing)
+- [Blog](https://bannx.com/blog)
+- [Terms of service](https://bannx.com/terms)
+- [Privacy policy](https://bannx.com/privacy)
+- [Status](https://bannx.com/status)
+
+## API Evangelist rating
+
+**Kin Score 61.4** — strong · rubric 0.27.0 · scored 2026-12-07
+
+| Facet | Score |
+|---|---|
+| Discoverability | 65.0 |
+| Contract quality | 67.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 23.7 |
+| Developer ergonomics | 46.9 |
+| Access clarity | 73.2 |
+
+**Agent readiness 69.9** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | verified |
+| Event Surface Described | unknown |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/bannx/](https://apis.io/providers/bannx/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Bannx: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/bannx/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
