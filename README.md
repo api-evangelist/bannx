@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Bannx provides a Render API that transforms design templates into on‑brand images, PDFs and videos. The service supports single‑item rendering as well as bulk jobs, offers workflow execution, brand data retrieval, and stable error codes. Documentation and guides are available at https://bannx.com/docs, and the OpenAPI specification can be fetched from https://bannx.com/openapi.json.
+Bannx is a creative automation platform that lets developers render on‑brand images, PDFs, videos and HTML ads from templates via a REST API or AI agents. Users can customize designs with variables, batch render from spreadsheets, and integrate with tools like Zapier or n8n. The service offers a free tier with 100 renders per month and paid plans starting at $15 for 1,000 credits, targeting marketers, designers and developers needing scalable visual content generation.
 
-**Areas:** Company · Render · API · Images · PDFs · Videos
+**Areas:** CreativeAutomation · Design · RenderingAPI · MarketingTools · AIIntegration
 
 ## Bannx on APIs.io
 
@@ -74,13 +74,13 @@ Everything profiled for Bannx is published on APIs.io rather than in this reposi
 
 ### APIs (7)
 
-- [Bannx Brands API](https://apis.io/apis/bannx/bannx-brands-api/) — The Brands API from Bannx — 2 operation(s) for brands.
-- [Bannx Content API](https://apis.io/apis/bannx/bannx-content-api/) — The Content API from Bannx — 2 operation(s) for content.
-- [Bannx Creatives API](https://apis.io/apis/bannx/bannx-creatives-api/) — The Creatives API from Bannx — 4 operation(s) for creatives.
-- [Bannx Integrations API](https://apis.io/apis/bannx/bannx-integrations-api/) — The Integrations API from Bannx — 7 operation(s) for integrations.
-- [Bannx Templates API](https://apis.io/apis/bannx/bannx-templates-api/) — The Templates API from Bannx — 2 operation(s) for templates.
-- [Bannx Verified documents API](https://apis.io/apis/bannx/bannx-verified-documents-api/) — The Verified documents API from Bannx — 2 operation(s) for verified documents.
-- [Bannx Workflows API](https://apis.io/apis/bannx/bannx-workflows-api/) — The Workflows API from Bannx — 2 operation(s) for workflows.
+- [Bannx Brands API](https://apis.io/apis/bannx/bannx-brands-api/) — The Brands API from Bannx, for brands.
+- [Bannx Content API](https://apis.io/apis/bannx/bannx-content-api/) — The Content API from Bannx, for content.
+- [Bannx Creatives API](https://apis.io/apis/bannx/bannx-creatives-api/) — The Creatives API from Bannx, for creatives.
+- [Bannx Integrations API](https://apis.io/apis/bannx/bannx-integrations-api/) — The Integrations API from Bannx, for integrations.
+- [Bannx Templates API](https://apis.io/apis/bannx/bannx-templates-api/) — The Templates API from Bannx, for templates.
+- [Bannx Verified documents API](https://apis.io/apis/bannx/bannx-verified-documents-api/) — The Verified documents API from Bannx, for verified documents.
+- [Bannx Workflows API](https://apis.io/apis/bannx/bannx-workflows-api/) — The Workflows API from Bannx, for workflows.
 
 ### Published properties
 
@@ -138,8 +138,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://bannx.com)
 - [Documentation](https://bannx.com/docs)
-- [API reference](https://bannx.com/openapi.json)
+- [API reference](https://bannx.com/docs/api)
 - [Pricing](https://bannx.com/pricing)
+- [Sign up](https://bannx.com/signup)
+- [Support](https://bannx.com/contact/sales)
 - [Blog](https://bannx.com/blog)
 - [Terms of service](https://bannx.com/terms)
 - [Privacy policy](https://bannx.com/privacy)
@@ -147,18 +149,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 61.4** — strong · rubric 0.27.0 · scored 2026-12-07
+**Kin Score 59.5** — strong · rubric 0.30.0 · scored 2026-12-07
 
 | Facet | Score |
 |---|---|
-| Discoverability | 65.0 |
-| Contract quality | 67.5 |
+| Discoverability | 71.7 |
+| Contract quality | 69.3 |
 | Contract governance | 79.1 |
-| Operational transparency | 23.7 |
-| Developer ergonomics | 46.9 |
-| Access clarity | 73.2 |
+| Operational transparency | 21.4 |
+| Developer ergonomics | 51.7 |
+| Access clarity | 59.1 |
 
-**Agent readiness 69.9** — agent-native
+**Agent readiness 69.7** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -171,10 +173,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | verified |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | verified |
-| Event Surface Described | unknown |
+| Event Surface Described | verified |
 | Agent Skills | unknown |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | served (partial credit) |
@@ -184,8 +186,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/bannx/](https://apis.io/providers/bannx/).
 
